@@ -1,0 +1,4 @@
+# 原始大 CSV 只通过 backup_parts/ 分块备份，不直接提交
+github近30天非fork仓库.csv
+*.csv.state.json
+*.log
